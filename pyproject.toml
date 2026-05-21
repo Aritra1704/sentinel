@@ -1,0 +1,35 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "sentinel"
+version = "0.1.0"
+description = "Local legal and compliance gatekeeper for freelance delivery workflows."
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+  "psycopg[binary]>=3.1,<4",
+]
+
+[project.optional-dependencies]
+dev = [
+  "pytest>=8,<9",
+]
+
+[project.scripts]
+sentinel = "sentinel.main:main"
+
+[tool.setuptools]
+include-package-data = true
+
+[tool.setuptools.package-data]
+sentinel = [
+  "docs/*.json",
+  "docs/*.md",
+  "docs/templates/*.md",
+  "docs/adrs/*.md",
+]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

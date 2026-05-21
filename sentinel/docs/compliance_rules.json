@@ -1,0 +1,81 @@
+{
+  "must_include": [
+    {
+      "code": "IP_OWNERSHIP_RESERVED",
+      "title": "Intellectual property must remain with the freelancer until final payment",
+      "severity": "high",
+      "description": "The contract must state that IP transfers only after all invoices are paid in full.",
+      "patterns": [
+        "ownership transfers upon final payment",
+        "intellectual property will transfer after final payment",
+        "upon receipt of all outstanding fees"
+      ],
+      "remediation": "Add a clause that delays IP assignment until full payment clears."
+    },
+    {
+      "code": "PAYMENT_TERMS_DEFINED",
+      "title": "Payment terms must be explicit",
+      "severity": "medium",
+      "description": "The agreement must define payment schedule, due dates, or milestones.",
+      "patterns": [
+        "payment schedule",
+        "invoice due",
+        "milestone payment",
+        "deposit"
+      ],
+      "remediation": "Define deposit requirements, milestone triggers, and invoice due dates."
+    }
+  ],
+  "forbidden": [
+    {
+      "code": "NET_90_TERMS",
+      "title": "Predatory delayed payment terms",
+      "severity": "critical",
+      "description": "Extended net payment terms create cash-flow risk for the freelancer.",
+      "patterns": [
+        "net 90",
+        "ninety (90) days",
+        "payment within 90 days"
+      ],
+      "remediation": "Negotiate net-15 or net-30 terms, or require a deposit before work begins."
+    },
+    {
+      "code": "UNLIMITED_LIABILITY",
+      "title": "Unlimited liability exposure",
+      "severity": "critical",
+      "description": "Unlimited indemnity or damages liability is too broad for independent delivery work.",
+      "patterns": [
+        "unlimited liability",
+        "without limitation",
+        "all damages of any kind"
+      ],
+      "remediation": "Cap liability to fees paid under the agreement, excluding willful misconduct if needed."
+    }
+  ],
+  "cautionary": [
+    {
+      "code": "BROAD_NON_COMPETE",
+      "title": "Broad non-compete obligation",
+      "severity": "high",
+      "description": "Wide non-compete clauses can prevent the freelancer from operating normally.",
+      "patterns": [
+        "shall not compete",
+        "any business similar",
+        "for a period of two years"
+      ],
+      "remediation": "Limit the scope, geography, and duration or replace with narrower confidentiality terms."
+    },
+    {
+      "code": "OPEN_ENDED_REVISIONS",
+      "title": "Unlimited revisions or support",
+      "severity": "medium",
+      "description": "Open-ended revision obligations can create unbounded delivery work.",
+      "patterns": [
+        "unlimited revisions",
+        "ongoing support at no additional cost",
+        "as many changes as requested"
+      ],
+      "remediation": "Add a fixed revision cap and define paid change-request handling."
+    }
+  ]
+}
